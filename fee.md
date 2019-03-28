@@ -1,5 +1,5 @@
 * [[Audio|fee_audio]]
-* [[Boom|fee_bloom]]
+* [[Bloom|fee_bloom]]
 * [[Blur|fee_blur]]
 * [[Crypt|fee_crypt]]
 * [[Deleter|fee_deleter]]
