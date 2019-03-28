@@ -46,5 +46,7 @@ Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type1);
 
 //インプットマネージャ。WebGLの時。共通でType1を使用。
 Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type1);
+
+//インプットシステム。設定不要。
 ```
 
