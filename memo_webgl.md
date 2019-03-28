@@ -50,3 +50,6 @@ Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type1);
 //インプットシステム。設定不要。
 ```
 
+* 問題点
+使用しているパッドの判別方法が不明なため、タイプの設定はユーザによる手動操作にとなる。
+
