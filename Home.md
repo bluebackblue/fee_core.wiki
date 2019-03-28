@@ -1,2 +1,2 @@
 * [[Fee|fee]]
-* [[webgl対応メモ|memo_webgl]]
+* [[WebGL対応メモ|memo_webgl]]
