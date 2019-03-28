@@ -9,7 +9,7 @@ string t_result_text = Fee.Platform.OpenPrompt("タイトル名","初期表示�
 ```
 
 * 問題点
-ダイアログを閉じるまでゲームフレームが完全停止する。
+	* ダイアログを閉じるまでゲームフレームが完全停止する。
 
 ## 新しいページでＵＲＬを開く対応
 
@@ -20,7 +20,7 @@ Fee.Platform.OpenUrl("https://****");
 ```
 
 * 問題点
-特になし
+	* 特になし
 
 ## ローカルファイルセーブの即時適応
 
@@ -32,7 +32,7 @@ Fee.File.Item t_savefile_item = Fee.File.File.GetInstance().RequestLoadLocalBina
 ```
 
 * 問題点
-特になし
+	* 特になし
 
 ## パッド対応
 
@@ -51,5 +51,5 @@ Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type1);
 ```
 
 * 問題点
-使用しているパッドの判別方法が不明なため、タイプの設定はユーザによる手動操作にとなる。
+	* 使用しているパッドの判別方法が不明なため、タイプの設定はユーザによる手動操作にとなる。
 
