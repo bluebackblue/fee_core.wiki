@@ -38,13 +38,13 @@ Fee.File.Item t_savefile_item = Fee.File.File.GetInstance().RequestLoadLocalBina
 
 * 例
 ```
-//UnityEditor、StandAloneWindowsの時。PS4パッド。
+//インプットマネージャ。UnityEditor、StandAloneWindowsの時。PS4パッド。
 Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type0);
 
-//UnityEditor、StandAloneWindowsの時。Xbox Oneパッド。
+//インプットマネージャ。UnityEditor、StandAloneWindowsの時。Xbox Oneパッド。
 Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type1);
 
-//WebGLの時。共通でType1を使用。
+//インプットマネージャ。WebGLの時。共通でType1を使用。
 Fee.Input.Pad.GetInstance().SetPadType(Fee.Input.Pad.PadType.Type1);
 ```
 
