@@ -18,7 +18,6 @@ Fee.Crypt.Item t_crypt_item = Fee.Crypt.Crypt.GetInstance().RequestEncryptPublic
 //完了待ちループ。
 if(t_crypt_item.IsBusy() == true){
 	//暗号化中。
-	this.text.SetText(this.step.ToString());
 }else{
 	if(t_crypt_item.GetResultType() == Fee.Crypt.Item.ResultType.Binary){
 		//成功。
@@ -31,6 +30,25 @@ if(t_crypt_item.IsBusy() == true){
 }
 ```
 
+```cs
+//プライベートキーで複合化。
+byte[] t_encrypt_binary;
+string t_private_key;
+Fee.Crypt.Item t_crypt_item = Fee.Crypt.Crypt.GetInstance().RequestDecryptPrivateKey(t_encrypt_binary,t_private_key);
+
+if(t_crypt_item.IsBusy() == true){
+	//暗号化中。
+}else{
+	if(t_crypt_item.GetResultType() == Fee.Crypt.Item.ResultType.Binary){
+		//成功。
+		byte[] t_binary = t_crypt_item.GetResultBinary();
+		t_crypt_item = null;
+	}else{
+		//失敗。
+		t_crypt_item = null;
+	}
+}
+```
 
 
 
