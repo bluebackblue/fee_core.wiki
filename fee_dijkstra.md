@@ -79,7 +79,7 @@ private struct LinkData : Fee.Dijkstra.Link_Base
 }
 ```
 
-```
+```cs
 //インスタンス作成。
 Fee.Dijkstra.Dijkstra<int,NodeData,LinkData> t_dijkstra = new Fee.Dijkstra.Dijkstra<int,NodeData,LinkData>();
 
