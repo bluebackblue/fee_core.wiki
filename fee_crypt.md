@@ -82,7 +82,7 @@ Fee.Crypt.Item t_crypt_item = Fee.Crypt.Crypt.GetInstance().RequestDecryptPass(t
 
 //完了待ちループ。
 if(t_crypt_item.IsBusy() == true){
-	//暗号化中。
+	//複合化中。
 }else{
 	if(t_crypt_item.GetResultType() == Fee.Crypt.Item.ResultType.Binary){
 		//成功。
