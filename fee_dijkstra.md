@@ -70,7 +70,7 @@ private struct LinkData : Fee.Dijkstra.Link_Base
 		return this.tocost;
 	}
 
-	/** 接[Link_Base]続先ノードへの到達コスト。設定。
+	/** [Link_Base]接続先ノードへの到達コスト。設定。
 	*/
 	public void SetToCost(long a_to_cost)
 	{
