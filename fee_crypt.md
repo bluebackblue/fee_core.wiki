@@ -95,7 +95,31 @@ if(t_crypt_item.IsBusy() == true){
 }
 ```
 
+```cs
+//証明書作成開始。
+byte[] t_plane_binary;
+string t_private_key;
+Fee.Crypt.Item t_crypt_item = Fee.Crypt.Crypt.GetInstance().RequestCreateSignaturePrivateKey(t_plane_binary,t_private_key);
 
+if(t_crypt_item.IsBusy() == true){
+	//作成中。
+}else{
+	if(t_crypt_item.GetResultType() == Fee.Crypt.Item.ResultType.Binary){
+		//成功。
+		byte[] t_binary = t_crypt_item.GetResultBinary();
+		t_crypt_item = null;
+	}else{
+		//失敗。
+		t_crypt_item = null;
+	}
+}
+```
 
-
+```
+//証明書検証開始。
+byte[] t_plane_binary;
+byte[] t_signature_binary;
+string t_public_key;
+Fee.Crypt.Item t_crypt_item =  Fee.Crypt.Crypt.GetInstance().RequestVerifySignaturePublicKey(t_plane_binary,t_signature_binary,t_public_key);
+```
 
