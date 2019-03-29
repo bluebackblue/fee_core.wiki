@@ -11,7 +11,7 @@ Fee.Crypt.Crypt.CreateInstance();
 
 ```cs
 //パブリックキーで暗号化。
-string t_public_key
+string t_public_key;
 byte[] t_plane_binary;
 Fee.Crypt.Item t_crypt_item = Fee.Crypt.Crypt.GetInstance().RequestEncryptPublicKey(t_plane_binary,t_public_key);
 
