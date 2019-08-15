@@ -31,7 +31,7 @@ Fee.Audio.Audio.GetInstance().SetSeVolume(0.8f);
 
 //ＢＧＭアンロード。
 {
-	//TODO:
+	Fee.Audio.Audio.GetInstance().UnLoadBgm();
 }
 
 //ＳＥロード。
