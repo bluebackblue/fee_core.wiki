@@ -36,7 +36,7 @@ Fee.Audio.Audio.GetInstance().SetSeVolume(0.8f);
 
 //ＳＥロード。
 {
-	long const SE_ID = 0x00000001;
+	const long SE_ID = 0x00000001;
 	t_pack_audioclip = t_prefab.GetComponent<Fee.Audio.Pack_AudioClip>();
 	if(t_pack_audioclip != null){
 		Fee.Audio.Audio.GetInstance().LoadSe(t_pack_audioclip ,SE_ID);
@@ -45,7 +45,7 @@ Fee.Audio.Audio.GetInstance().SetSeVolume(0.8f);
 
 //ＳＥアンロード。
 {
-	long const SE_ID = 0x00000001;
+	const long SE_ID = 0x00000001;
 	Fee.Audio.Audio.GetInstance().UnLoadSe(SE_ID);
 }
 ```
