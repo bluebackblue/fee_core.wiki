@@ -1,1 +1,1 @@
-![demo](https://github.com/wiki/bluebackblue/fee_core/images/fee_01.gif)
+![demo](https://github.com/bluebackblue/fee_core/wiki/images/fee_01.gif)
